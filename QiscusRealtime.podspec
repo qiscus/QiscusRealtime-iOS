@@ -13,7 +13,7 @@ s.source       = { :git => "https://github.com/qiscus/QiscusRealtime-iOS.git", :
 s.source_files  = "QiscusRealtime", "Source/QiscusRealtime/**/*.{h,m,swift,xib}"
 s.ios.frameworks = ["CFNetwork", "Security", "Foundation", "MobileCoreServices"]
 s.requires_arc = true
-s.platform      = :ios, "10.0"
+s.platform      = :ios, "13.0"
 
 s.dependency 'CocoaMQTT', '2.0.8'
 
