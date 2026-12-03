@@ -6,8 +6,8 @@ import PackageDescription
 let package = Package(
     name: "QiscusRealtime-iOS",
     platforms: [
-            .macOS(.v10_12),
-            .iOS(.v10),
+            .macOS(.v10_15),
+            .iOS(.v13),
     ],
     products: [
         .library(
@@ -24,5 +24,10 @@ let package = Package(
             name: "QiscusRealtime",
             dependencies: ["CocoaMQTT"],
             path: "Source"),
+        .testTarget(
+            name: "QiscusRealtimeTests",
+            dependencies: ["QiscusRealtime"],
+            path: "QiscusRealtimeTests",
+            exclude: ["Info.plist"]),
     ]
 )
